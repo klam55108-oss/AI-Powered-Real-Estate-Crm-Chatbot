@@ -1,115 +1,127 @@
 # ImobiBotBrasil
 
-Sistema de chatbot para imobiliárias com assistente virtual Louis.
+Chatbot system for real estate agents provided by Louis Virtual Assistant
 
-## Requisitos
+## Requirements
 
-- Python 3.8 ou superior
-- Navegador web moderno (Chrome, Firefox, Edge, etc.)
+- Python 3.8 or higher
+- A modern web browser (Chrome, Firefox, Edge, etc.)
 
-## AVISO!
+## Note!
 
-- Antes de qualquer coisa, instale o python em sua máquina na versão 3.8 ou superior.
-- Visite o site para instalar: https://www.python.org/downloads/
-- Antes de inciar a instalação do Python, selecione a opção "Add Python to PATH".
-- Ao concluir as configurações iniciais, crie uma conta na GROQ AI: https://groq.com/
-- Ao criar uma chave da API na GROQ AI, cria na raiz do projeto um arquivo `.env`.
-- Copie sua chave da API e navegue até o arquivo `.env`.
-- Logo em seguida coloque na primeira linha da seguinte forma `GROQ_API_KEY=Cole_Sua_Chave_Aqui`.
+- First, install Python 3.8 or higher on your computer.
 
-## Dependências
+- Install from the following website: https://www.python.org/downloads/
+- Before starting the Python installation, select the "Add Python to PATH" option.
 
-O sistema utiliza as seguintes bibliotecas Python:
-- Flask 3.1.0
+- Once the initial setup is complete, create an account on GROQ AI: https://groq.com/
+- When generating an API key on GROQ AI, create a `.env` file in the project root.
+
+- Copy the generated API key and paste it into the `.env` file.
+
+- Enter `GROQ_API_KEY=Paste your API key here` on the first line. ## Dependencies
+
+This system uses the following Python libraries: - Flask 3.1.0
 - flask-cors 5.0.1
 - mysql-connector-python 9.2.0
 - python-dotenv 1.0.1
 - requests 2.32.3
-- E outras dependências listadas no arquivo `requirements.txt`
+- and other dependencies listed in the `requirements.txt` file.
 
-## Instalação De Dependências
+## Installing Dependencies
 
 ### Windows
 
-1. Clone este repositório
-2. No terminal, Execute o arquivo `setup.bat` (digite --> ./setup.bat)
-3. Digite no terminal `pip install flask flask-cors`.
-4. Digite também `pip install openai`
-5. Em seguida, digite `pip install python-dotenv`
-3. Após toda a instalação, reinicie o seu dispositivo para garantir o funcionamento completo.
-4. Aguarde a instalação das dependências e criação do banco de dados
-5. Após a conclusão, execute o servidor com o comando indicado ao final da instalação
+1. Clone this repository.
 
-### Linux/Mac
+2. Run the `setup.bat` file in the terminal (Enter --> ./setup.bat).
 
-1. Clone ou baixe este repositório
-2. Execute o script de instalação:
-   ```bash
-   chmod +x setup.sh
-   ./setup.sh
-   ```
-3. Aguarde a instalação das dependências e criação do banco de dados
-4. Após a conclusão, execute o servidor com o comando indicado ao final da instalação
+3. In the terminal, type `pip install flask flask-cors`.
 
-## Executando o Sistema
+4. Also type `pip install openai`.
 
-Primeiro você deve criar todos os imóveis no banco de dados, executando o comando:
+5. Then type `pip install python-dotenv`.
+
+6. Once the installation is complete, restart your device to ensure everything is working properly. 7. Wait for the dependency installation and database creation to complete.
+
+5. Once the installation is complete, run the server using the command provided at the end of the installation.
+
+###Linux/Mac
+
+1. Clone or download this repository.
+
+2. Run the installation script.
+
+`bash
+chmod +x setup.sh ./setup.sh
+
+``
+
+3. Wait for the required dependencies to be installed and the database to be created.
+
+4. Once the installation is complete, start the server using the command provided at the end of the installation.
+
+## System Initialization
+
+First, you must create all properties in the database by running the following command:
 
 ```bash
-# No Windows (a partir da pasta raiz do projeto)
-python backend\app\database.py
+# Windows (project root folder) `python backend\app\database.py`
 
-# No Linux/Mac (a partir da pasta raiz do projeto)
-python backend/app/database.py
+# Linux/Mac (project root folder) `python backend/app/database.py`
+
 ```
 
-Após a instalação, você pode iniciar o servidor com:
+Once the installation is complete, you can start the server using the following command:
 
 ```bash
-# No Windows (a partir da pasta raiz do projeto)
-python backend\app\main.py
+# Windows (project root folder)
+`python backend\app\main.py`
 
-# No Linux/Mac (a partir da pasta raiz do projeto)
-python backend/app/main.py
-```
+# Linux/Mac (project root folder)
+`python backend/app/main.py`
 
-Acesse o sistema em seu navegador através do endereço:
+You can access the system using the following address in a web browser:
+
 http://localhost:8080
 
-## Recursos
+## Features
 
-- Interface de chat amigável
-- Busca de imóveis por diversos critérios
-- Visualização paginada de resultados
-- Assistente virtual inteligente (Louis)
+- User-friendly chat interface
+- Attribute search using various conditions
+- Result pagination
+- Intelligent virtual assistant (Louis)
 
-## Estrutura do Projeto
+## System Architecture Project
 
-```
-ImobiBotBrasil/
+ImobiBotBrazil/
 ├── backend/
-│   ├── chatbot.py
-│   ├── database.py
-│   ├── imoveis.py
-│   ├── main.py
-│   └── requirements.txt
+│ ├── chatbot.py
+│ ├── database.py
+│ ├── imoveis.py
+│ ├── main.py
+│ └── requirements.txt
 ├── frontend/
-│   ├── assets/
-│   │   ├── images/
-│   │   └── videos/
-│   ├── scripts/
-│   ├── styles/
-│   └── index.html
+│ ├── assets/
+│ │ ├── images/
+│ │ └── videos/
+│ ├── scripts/
+│ ├── styles/
+│ └── index.html
 ├── setup.bat
 ├── setup.sh
 └── README.md
+
 ```
 
-## Solução de Problemas
+## Problems Troubleshooting
 
-Se encontrar problemas durante a instalação:
+If you encounter problems during installation:
 
-1. Verifique se o Python está instalado corretamente
-2. Certifique-se de que o arquivo `requirements.txt` está na pasta `backend/`
-3. Verifique se há permissões suficientes para criar e modificar arquivos
-4. Para erros específicos, verifique as mensagens exibidas durante a execução do script de instalação
+1. Verify that Python is installed correctly.
+
+2. Verify that the `requirements.txt` file exists in the `backend/` folder.
+
+3. Verify that you have sufficient permissions to create and modify the file.
+
+4. If you encounter a specific error, check the messages displayed while running the installation script.
